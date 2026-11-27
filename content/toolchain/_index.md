@@ -1,7 +1,7 @@
 ---
 title: "MineKot Toolchain"
 params:
-  menuPre: "<i class=\"fa-solid fa-toolbox\"></i> "
+  menuPre: "<i class=\"fa-solid fa-toolbox\" /> "
 weight: 2
 ---
 

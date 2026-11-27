@@ -1,7 +1,7 @@
 ---
 title: "Markdown Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-markdown\"></i> "
+  menuPre: "<i class=\"devicons devicons-markdown\" /> "
 weight: 7
 ---
 

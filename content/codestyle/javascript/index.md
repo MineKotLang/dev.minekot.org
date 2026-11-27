@@ -1,7 +1,7 @@
 ---
 title: "JavaScript Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-javascript\"></i> "
+  menuPre: "<i class=\"devicons devicons-javascript\" /> "
 weight: 2
 ---
 

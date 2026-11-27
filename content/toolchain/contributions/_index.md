@@ -1,7 +1,7 @@
 ---
 title: "Contributor Guide"
 params:
-  menuPre: "<i class=\"fa-solid fa-users-cog\"></i> "
+  menuPre: "<i class=\"fa-solid fa-users-cog\" /> "
 weight: 1
 ---
 

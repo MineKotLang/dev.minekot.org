@@ -1,7 +1,7 @@
 ---
 title: "JSON Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-json\"></i> "
+  menuPre: "<i class=\"devicons devicons-json\" /> "
 weight: 5
 ---
 

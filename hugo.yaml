@@ -1,4 +1,4 @@
-# $schema: ./schemas/hugo.json
+# $schema: https://www.schemastore.org/hugo.json
 
 baseURL: https://dev.minekot.org/
 locale: en-us
@@ -73,7 +73,7 @@ menus:
     - identifier: home
       weight: 1
       url: "/"
-      name: "<div class=\"minekot-docs-home-link\" style=\"text-align: center;\" ><i class=\"fa-fw fas fa-home\"></i> Home</div>"
+      name: "<div class=\"minekot-docs-home-link\" style=\"text-align: center;\" ><i class=\"fa-fw fas fa-home\" /> Home</div>"
 
 markup:
   goldmark:

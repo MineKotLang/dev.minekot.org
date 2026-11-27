@@ -1,7 +1,7 @@
 ---
 title: "Kotlin Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-kotlin-icon\"></i> "
+  menuPre: "<i class=\"devicons devicons-kotlin-icon\" /> "
 weight: 1
 ---
 
@@ -57,17 +57,43 @@ The global default indent size is four spaces, and the tab width is four spaces.
 
 When embedding variables, properties, or methods within a string template, curly braces (`${}`) are required. Omission of curly braces for simple variables is not allowed.
 
+String concatenation using the `+` operator is not allowed. Strings are built using string templates instead.
+
 [//]: # (@formatter:off)
 `````kotlin
 // Correct
 val greeting = "Hello, ${name}!"
+val message = "Player ${player.name} has ${player.level} levels"
 
 // Incorrect
 val greeting = "Hello, $name!"
+val message = "Player " + player.name + " has " + player.level + " levels"
 `````
 [//]: # (@formatter:on)
 
-### 4.6 Blank lines
+### 4.6 String literals
+
+Literal newline characters (`\n`, `\r`, `\r\n`) are not used inside single-line string literals. Line breaks are expressed through explicit escape sequences or multiline strings where the content genuinely spans multiple lines. Multiline strings (`"""`) are reserved for content that is inherently multiline, such as SQL statements, JSON templates, or embedded resources. Newlines are permitted wherever the string semantics require them, including multiline strings, regular expressions, and other patterns where line breaks are part of the matched or produced content.
+
+Raw strings (`"""`) are not used unless absolutely necessary. Regular escaped string literals are preferred for single-line content, and multiline strings are only used when the content itself contains line breaks that cannot be expressed more clearly otherwise.
+
+[//]: # (@formatter:off)
+`````kotlin
+// Correct
+val message = "Line one\nLine two"
+val query = """
+    SELECT * FROM players
+    WHERE uuid = ${player.uuid}
+""".trimIndent()
+
+// Incorrect
+val message = """Line one
+Line two"""
+val singleLine = """This is a single line of text"""
+`````
+[//]: # (@formatter:on)
+
+### 4.7 Blank lines
 
 No blank lines are kept before the `right braces` in code and declarations. There are no blank lines after `class headers` or around `block when branches`. One blank line is kept before declarations with comments or annotations on separate lines.
 
@@ -87,6 +113,8 @@ Core system functionality uses APIs in this order:
 4. Documented native escape hatches when a portable abstraction would lose required behavior.
 
 `kotlinx-serialization` is used for serialization and supported data formats. `kotlinx-io` is used for portable file and stream operations. `kotlinx-coroutines` owns asynchronous lifecycles, cancellation, delays, and background concurrency. Missing portable capabilities are added to demand-driven MineKot helper libraries rather than repeatedly implemented by consumers.
+
+JetBrains `Exposed` is the preferred library for SQL and database access, including schema definitions, queries, transactions, and supported data-access patterns. It is used both by consumers and inside MineKot helper implementations and platform adapters. Raw JDBC or platform-specific database APIs are restricted to those same helper implementations and adapters, mirroring the layering rules above.
 
 ### 5.3 Versioning
 

@@ -1,7 +1,7 @@
 ---
 title: "Testing & Validation"
 params:
-  menuPre: "<i class=\"fa-solid fa-vial-circle-check\"></i> "
+  menuPre: "<i class=\"fa-solid fa-vial-circle-check\" /> "
 weight: 4
 ---
 

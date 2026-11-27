@@ -1,7 +1,7 @@
 ---
 title: "Style & Standards"
 params:
-  menuPre: "<i class=\"fa-solid fa-list-check\"></i> "
+  menuPre: "<i class=\"fa-solid fa-list-check\" /> "
 weight: 3
 ---
 

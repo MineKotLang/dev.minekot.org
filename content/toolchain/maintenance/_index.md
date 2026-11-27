@@ -1,7 +1,7 @@
 ---
 title: "Maintenance Handbook"
 params:
-  menuPre: "<i class=\"fa-solid fa-screwdriver-wrench\"></i> "
+  menuPre: "<i class=\"fa-solid fa-screwdriver-wrench\" /> "
 weight: 2
 ---
 

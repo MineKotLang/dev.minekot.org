@@ -1,7 +1,7 @@
 ---
 title: "TypeScript Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-typescript-icon\"></i> "
+  menuPre: "<i class=\"devicons devicons-typescript-icon\" /> "
 weight: 2
 ---
 

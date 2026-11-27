@@ -1,7 +1,7 @@
 ---
 title: "Coding Standards & Style"
 params:
-  menuPre: "<i class=\"fa-solid fa-file-code\"></i> "
+  menuPre: "<i class=\"fa-solid fa-file-code\" /> "
 weight: 1
 ---
 
