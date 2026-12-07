@@ -1,7 +1,7 @@
 ---
 title: "Module Architecture"
 params:
-  menuPre: "<i class=\"fa-solid fa-sitemap\" /> "
+  menuPre: "<i class=\"fa-solid fa-sitemap\"></i> "
 weight: 2
 ---
 

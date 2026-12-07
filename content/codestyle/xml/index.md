@@ -1,7 +1,7 @@
 ---
 title: "XML Style Guide"
 params:
-  menuPre: "<i class=\"fa-solid fa-code\" /> "
+  menuPre: "<i class=\"fa-solid fa-code\"></i> "
 weight: 6
 ---
 

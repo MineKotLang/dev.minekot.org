@@ -1,7 +1,7 @@
 ---
 title: "CSS Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-css\" /> "
+  menuPre: "<i class=\"devicons devicons-css\"></i> "
 weight: 4
 ---
 

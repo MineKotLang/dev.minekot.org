@@ -1,7 +1,7 @@
 ---
 title: "Custom Detekt Rules"
 params:
-  menuPre: "<i class=\"fa-solid fa-spell-check\" /> "
+  menuPre: "<i class=\"fa-solid fa-spell-check\"></i> "
 weight: 3
 ---
 

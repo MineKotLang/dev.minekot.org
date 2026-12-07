@@ -1,7 +1,7 @@
 ---
 title: "Publishing & Releases"
 params:
-  menuPre: "<i class=\"fa-solid fa-upload\" /> "
+  menuPre: "<i class=\"fa-solid fa-upload\"></i> "
 weight: 1
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "CI/CD & Pipelines"
 params:
-  menuPre: "<i class=\"fa-solid fa-gears\" /> "
+  menuPre: "<i class=\"fa-solid fa-gears\"></i> "
 weight: 2
 ---
 

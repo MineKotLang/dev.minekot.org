@@ -1,7 +1,7 @@
 ---
 title: "Kotlin Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-kotlin-icon\" /> "
+  menuPre: "<i class=\"devicons devicons-kotlin-icon\"></i> "
 weight: 1
 ---
 

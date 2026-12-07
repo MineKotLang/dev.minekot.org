@@ -1,7 +1,7 @@
 ---
 title: "Local Setup"
 params:
-  menuPre: "<i class=\"fa-solid fa-laptop-code\" /> "
+  menuPre: "<i class=\"fa-solid fa-laptop-code\"></i> "
 weight: 1
 ---
 

@@ -7,9 +7,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3223c53f-2898-49bc-8677-8bbf28139031" name="Changes" comment="style: refine Gradle dependency rules and Kotlin test comment guidance&#10;&#10;- Require Gradle dependencies to use version catalogs and type-safe project accessors.&#10;- Document allowed cross-cutting `allprojects`/`subprojects` usage, simple task hooks, and required Gradle feature previews.&#10;- Clarify Kotlin fallback to official conventions and encourage comments in test code.&#10;- Add DB Navigator IDE project settings.&#10;&#10;Signed-off-by: GuavaDealer (Idan Nehama) &lt;GuavaDealer@gmail.com&gt;">
-      <change beforePath="$PROJECT_DIR$/.idea/dbnavigator.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/dbnavigator.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/externalDependencies.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/externalDependencies.xml" afterDir="false" />
+    <list default="true" id="3223c53f-2898-49bc-8677-8bbf28139031" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/codestyle/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/_index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/codestyle/css/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/css/index.md" afterDir="false" />
@@ -32,7 +31,6 @@
       <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/ci-cd/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/ci-cd/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/lint-rules/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/lint-rules/index.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/publishing/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/publishing/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/hugo.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/hugo.yaml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,7 +53,7 @@
     </assistant-settings>
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="140" />
+    <option name="cachedIndexableFilesCount" value="64" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="ExternalProjectsData">
@@ -89,6 +87,10 @@
     <option name="customHugoPath" value="" />
     <option name="defaultHugoNewOptions" value="" />
   </component>
+  <component name="KmpPackageLockUpdaterData"><![CDATA[{
+  "jsModulesKotlinGradlePluginVersion": {},
+  "wasmModulesKotlinGradlePluginVersion": {}
+}]]></component>
   <component name="KmpPackageLockUpdaterState">{
   &quot;jsModulesKotlinGradlePluginVersion&quot;: {},
   &quot;wasmModulesKotlinGradlePluginVersion&quot;: {}
@@ -102,61 +104,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0000003954503756" />
-      <entry key="MS500" value="1.052414917830142" />
-      <entry key="S2" value="1.5242860239986689" />
-      <entry key="S5" value="2.035977394914682" />
-      <entry key="S10" value="2.403374038723708" />
-      <entry key="S30" value="2.9402454534574307" />
-      <entry key="S60" value="3.5957364412122517" />
-      <entry key="M2" value="4.403299902799931" />
-      <entry key="M5" value="5.287333826099233" />
-      <entry key="M10" value="6.017990935240957" />
-      <entry key="M15" value="7.015678891382438" />
-      <entry key="M30" value="14.224505267603027" />
-      <entry key="H1" value="39.35159386993279" />
-      <entry key="H2" value="109.48075183239573" />
-      <entry key="H4" value="312.8517062727117" />
-      <entry key="D1" value="1842.813455834134" />
-      <entry key="W1" value="2860.272273648528" />
+      <entry key="MS100" value="1.0000355448482199" />
+      <entry key="MS500" value="1.1289793061060291" />
+      <entry key="S2" value="1.809386670177612" />
+      <entry key="S5" value="3.463487705417222" />
+      <entry key="S10" value="6.461838252645983" />
+      <entry key="S30" value="12.778116602748849" />
+      <entry key="S60" value="16.32658996218541" />
+      <entry key="M2" value="19.190231056917856" />
+      <entry key="M5" value="21.767828455132676" />
+      <entry key="M10" value="23.179565114572018" />
+      <entry key="M15" value="24.398177660235294" />
+      <entry key="M30" value="31.717801826859365" />
+      <entry key="H1" value="56.75483887326843" />
+      <entry key="H2" value="126.70259255217383" />
+      <entry key="H4" value="329.76649476075465" />
+      <entry key="D1" value="1859.7590646541146" />
+      <entry key="W1" value="2878.038626093505" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.041988546153194E-13" />
-      <entry key="MS500" value="0.003321383437750765" />
-      <entry key="S2" value="0.24006550120652373" />
-      <entry key="S5" value="0.565108580471933" />
-      <entry key="S10" value="0.7517370421044401" />
-      <entry key="S30" value="0.909261181148908" />
-      <entry key="S60" value="0.9535518764854423" />
-      <entry key="M2" value="0.9764998087482885" />
-      <entry key="M5" value="0.9905346516484902" />
-      <entry key="M10" value="0.997951789987507" />
-      <entry key="M15" value="1.027615273790219" />
-      <entry key="M30" value="1.3631636541848" />
-      <entry key="H1" value="2.465848069237175" />
-      <entry key="H2" value="6.5832014513848875" />
-      <entry key="H4" value="25.059925804236823" />
-      <entry key="D1" value="170.286064797185" />
-      <entry key="W1" value="258.6275653382357" />
+      <entry key="MS100" value="2.3581860412392283E-227" />
+      <entry key="MS500" value="4.726238273967326E-46" />
+      <entry key="S2" value="4.662607986247863E-12" />
+      <entry key="S5" value="2.9339422506300706E-5" />
+      <entry key="S10" value="0.005416587717954974" />
+      <entry key="S30" value="0.17562052059835967" />
+      <entry key="S60" value="0.4190710209479532" />
+      <entry key="M2" value="0.6473569501812377" />
+      <entry key="M5" value="0.8403463807359159" />
+      <entry key="M10" value="0.9191870390522817" />
+      <entry key="M15" value="0.9728071882874266" />
+      <entry key="M30" value="1.3263132497754673" />
+      <entry key="H1" value="2.4322900855411316" />
+      <entry key="H2" value="6.538252260178431" />
+      <entry key="H4" value="24.97422640986559" />
+      <entry key="D1" value="170.18886944123582" />
+      <entry key="W1" value="258.60647179984034" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.0302782954631574E-4" />
-      <entry key="MS500" value="0.21163724105776924" />
-      <entry key="S2" value="1.285097531772044" />
-      <entry key="S5" value="2.3024872591657974" />
-      <entry key="S10" value="2.971998452127875" />
-      <entry key="S30" value="3.7774065169638353" />
-      <entry key="S60" value="4.51023629365088" />
-      <entry key="M2" value="5.358774461001981" />
-      <entry key="M5" value="6.2688750567178" />
-      <entry key="M10" value="7.011283911300098" />
-      <entry key="M15" value="8.039998162334388" />
-      <entry key="M30" value="15.585124682148427" />
-      <entry key="H1" value="41.81464551772691" />
-      <entry key="H2" value="116.05898844895734" />
-      <entry key="H4" value="337.89986144747127" />
-      <entry key="D1" value="2013.0836902466071" />
-      <entry key="W1" value="3118.8963276623676" />
+      <entry key="MS100" value="0.9330678048826286" />
+      <entry key="MS500" value="1.114676756814651" />
+      <entry key="S2" value="1.8050738461113627" />
+      <entry key="S5" value="3.46084349408271" />
+      <entry key="S10" value="6.463576603299721" />
+      <entry key="S30" value="12.938294599923914" />
+      <entry key="S60" value="16.727572721910263" />
+      <entry key="M2" value="19.823135957335033" />
+      <entry key="M5" value="22.60032597777833" />
+      <entry key="M10" value="24.094349128498713" />
+      <entry key="M15" value="25.3677894883687" />
+      <entry key="M30" value="33.0416017675244" />
+      <entry key="H1" value="59.18435160156266" />
+      <entry key="H2" value="133.2359043632199" />
+      <entry key="H4" value="354.7289860330181" />
+      <entry key="D1" value="2029.9321119521458" />
+      <entry key="W1" value="3136.6415867418723" />
     </decayedShown>
   </component>
   <component name="OptimizeOnSaveOptions">
@@ -180,6 +182,7 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
     "Hugo.Run.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.MCP Project settings loaded": "true",
@@ -235,8 +238,8 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-a9fadf26ba24-intellij.indexing.shared.core-IU-262.12573.58" />
-        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.12573.58" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
+        <option value="bundled-js-predefined-d6986cc7102b-9f26556bf277-JavaScript-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -400,7 +403,9 @@
     <MESSAGE value="style: refine and clarify Gradle and Kotlin style guides&#10;&#10;- **Gradle Style Guide (`content/codestyle/gradle/index.md`):**&#10;    - Update Kotlin compilation examples to use `KotlinJvmCompile`, `compilerOptions`, and target `JvmTarget.JVM_21`.&#10;    - Clarify task configuration avoidance APIs (`register`, `named`, `withType().configureEach`) and add an example for incorrect eager lookup.&#10;    - Introduce a &quot;Pinned compatibility baseline&quot; rule, stating that toolchain releases use exact, tested versions of Java, Gradle, and Kotlin.&#10;    - Reorder repository declarations in an example to place `mavenLocal()` first.&#10;&#10;- **Kotlin Style Guide (`content/codestyle/kotlin/index.md`):**&#10;    - Revise API usage guidelines to establish a clear hierarchy: stdlib/`kotlinx`, MineKot helpers, and platform APIs.&#10;    - Replace the &quot;use latest stable&quot; versioning rule with a policy of using the pinned baseline from the current MineKot Toolchain release.&#10;    - Refine error handling rules to promote `Result` for recoverable failures via typed helpers, while clarifying valid uses for `try-catch`.&#10;    - Update the iteration rule to treat `for` loops and `forEach` as semantically distinct choices rather than preferring one form.&#10;    - Evolve the &quot;zero hardcoding&quot; rule into a more nuanced &quot;intent-based value extraction&quot; guideline.&#10;    - Clarify that `MiniMessage` is for rich text on Adventure-capable surfaces, while other outputs remain plain text.&#10;    - Adjust KDoc rules to focus on documenting non-obvious contracts for public/protected APIs and properties, discouraging redundant documentation." />
     <MESSAGE value="style: update Kotlin style guide and synchronize IDE workspace settings&#10;&#10;- Add new sections for property assignment (`=` over `.set()`) and localization rules to the Kotlin Style Guide (`content/codestyle/kotlin/index.md`).&#10;- Remove outdated Markdown settings file (`.idea/markdown.xml`) and update IDE workspace configuration state (`.idea/workspace.xml`)." />
     <MESSAGE value="style: refine Gradle dependency rules and Kotlin test comment guidance&#10;&#10;- Require Gradle dependencies to use version catalogs and type-safe project accessors.&#10;- Document allowed cross-cutting `allprojects`/`subprojects` usage, simple task hooks, and required Gradle feature previews.&#10;- Clarify Kotlin fallback to official conventions and encourage comments in test code.&#10;- Add DB Navigator IDE project settings.&#10;&#10;Signed-off-by: GuavaDealer (Idan Nehama) &lt;GuavaDealer@gmail.com&gt;" />
-    <option name="LAST_COMMIT_MESSAGE" value="" />
+    <MESSAGE value="style: refine Kotlin string rules and self-close menu icons&#10;&#10;- Require string templates over concatenation and clarify raw string literal usage.&#10;- Add Exposed as the preferred SQL/database access library.&#10;- Convert documentation menu icons to self-closing tags and update the Hugo schema reference.&#10;- Remove the deprecated Hugo IDE plugin dependency and sync workspace state." />
+    <MESSAGE value="hopefully patch sidebar icons issues" />
+    <option name="LAST_COMMIT_MESSAGE" value="hopefully patch sidebar icons issues" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

@@ -1,7 +1,7 @@
 ---
 title: "YAML Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-yaml\" /> "
+  menuPre: "<i class=\"devicons devicons-yaml\"></i> "
 weight: 8
 ---
 

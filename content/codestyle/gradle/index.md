@@ -1,7 +1,7 @@
 ---
 title: "Gradle Style Guide"
 params:
-  menuPre: "<i class=\"devicons devicons-gradle\" /> "
+  menuPre: "<i class=\"devicons devicons-gradle\"></i> "
 weight: 1
 ---
 
