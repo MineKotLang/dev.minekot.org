@@ -7,31 +7,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3223c53f-2898-49bc-8677-8bbf28139031" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/Project_Default.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/_index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/css/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/css/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/gradle/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/gradle/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/html/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/html/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/javascript/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/javascript/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/json/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/json/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/kotlin/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/kotlin/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/markdown/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/markdown/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/typescript/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/typescript/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/xml/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/xml/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/codestyle/yaml/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/codestyle/yaml/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/_index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/contributions/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/contributions/_index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/contributions/architecture/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/contributions/architecture/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/contributions/setup/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/contributions/setup/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/contributions/style-guide/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/contributions/style-guide/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/contributions/testing/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/contributions/testing/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/_index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/_index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/ci-cd/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/ci-cd/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/lint-rules/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/lint-rules/index.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/content/toolchain/maintenance/publishing/index.md" beforeDir="false" afterPath="$PROJECT_DIR$/content/toolchain/maintenance/publishing/index.md" afterDir="false" />
-    </list>
+    <list default="true" id="3223c53f-2898-49bc-8677-8bbf28139031" name="Changes" comment="hopefully patch sidebar icons issues" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
